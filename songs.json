@@ -1,6 +1,126 @@
 [
   {
     "id": "song_01",
+    "title": "Hajara",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/ALI_JITA_-_HAJARA_OFFICIAL_SONG_2021(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_02",
+    "title": "Na Janje",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/ALI_JITA_-_NA_JANJE__official_audio_(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_03",
+    "title": "Abba Gida Gida (feat. Ado Gwanja)",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Abba_gida_gida_-_Ali_jita_x_Ado_gwanja(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_04",
+    "title": "Aminiya",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_Aminiya__official_video__2023(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_05",
+    "title": "Dawo Gida",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_Dawo_Gida_Video(256k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_06",
+    "title": "Ga Amarya Zahra",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_Ga_Amarya_Zahra(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_07",
+    "title": "Gimbiya Jamila",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_Gimbiya_Jamila(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_08",
+    "title": "Hauwa",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_Hauwa__Official_Audio_(128k).mp3.vm.au",
+    "coverUrl": null
+  },
+  {
+    "id": "song_09",
+    "title": "Hauwa",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_Hauwa__Official_Audio_(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_10",
+    "title": "If I Let You Go",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_If_I_let_you_go(256k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_11",
+    "title": "Rahama",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_Rahama__official_music_video_(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_12",
+    "title": "Sallama (feat. Ado Gwanja)",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_SALLAMA_Ft_Ado_Gwanja(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_13",
+    "title": "Sadaki",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_Sadaki__official_video__2024(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_14",
+    "title": "Superstar",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_Superstar__Official_Music_Video_(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_15",
+    "title": "Tambura",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_-_Tambura___official_audio___2022(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_16",
     "title": "Bazawara",
     "artist": "Ali Jita",
     "durationMs": 215000,
@@ -8,7 +128,7 @@
     "coverUrl": null
   },
   {
-    "id": "song_02",
+    "id": "song_17",
     "title": "Darling Remix (feat. Og Abbah)",
     "artist": "Ali Jita",
     "durationMs": 198000,
@@ -16,7 +136,7 @@
     "coverUrl": null
   },
   {
-    "id": "song_03",
+    "id": "song_18",
     "title": "Ina Ma",
     "artist": "Ali Jita",
     "durationMs": 240000,
@@ -24,7 +144,7 @@
     "coverUrl": null
   },
   {
-    "id": "song_04",
+    "id": "song_19",
     "title": "Kurman Zance",
     "artist": "Ali Jita",
     "durationMs": 182000,
@@ -32,7 +152,7 @@
     "coverUrl": null
   },
   {
-    "id": "song_05",
+    "id": "song_20",
     "title": "Sallama (feat. Ado Gwanja)",
     "artist": "Ali Jita",
     "durationMs": 210000,
@@ -40,7 +160,7 @@
     "coverUrl": null
   },
   {
-    "id": "song_06",
+    "id": "song_21",
     "title": "Sadaki",
     "artist": "Ali Jita",
     "durationMs": 205000,
@@ -48,7 +168,7 @@
     "coverUrl": null
   },
   {
-    "id": "song_07",
+    "id": "song_22",
     "title": "Yau Da Labari",
     "artist": "Ali Jita",
     "durationMs": 225000,
@@ -56,7 +176,423 @@
     "coverUrl": null
   },
   {
-    "id": "song_08",
+    "id": "song_23",
+    "title": "Bahaushiya (feat. Morell)",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_Jita_ft_Morell_-_Bahaushiya(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_24",
+    "title": "Ango Amarya",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita-_Ango_Amarya_official_Audio(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_25",
+    "title": "Hafsa",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita-_Hafsa_official_Audio(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_26",
+    "title": "Adul x Safee",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Adul_x_Safee_??(256k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_27",
+    "title": "Alkasim Gold",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Alkasim_Gold(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_28",
+    "title": "Allah Ga Abba Nan",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Allah_Ga_Abba_Nan(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_29",
+    "title": "Amarsu",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Amarsu(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_30",
+    "title": "Asiya",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Asiya_official_Audio(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_31",
+    "title": "Atiku Ne Amsa",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Atiku_ne_Amsa(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_32",
+    "title": "Aya Aya",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Aya_Aya_official_Video(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_33",
+    "title": "Call On Me",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Call_on_me__official_music_Video_(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_34",
+    "title": "Ceto",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Ceto(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_35",
+    "title": "Daga Wasa",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Daga_Wasa_Official_Audio(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_36",
+    "title": "Dan Almajiri",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Dan_almajiri_official_video(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_37",
+    "title": "Dauda Lawan Dare Sai Kayi",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Dauda_lawan_dare_sai_kayi(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_38",
+    "title": "Daura",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Daura(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_39",
+    "title": "Dije",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Dije(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_40",
+    "title": "Excellency Nafisa",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Excellency_Nafisa(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_41",
+    "title": "Farin Wata",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Farin_wata(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_42",
+    "title": "Fiddausi",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Fiddausi(256k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_43",
+    "title": "Gari Ya Waye",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Gari_Ya_Waye(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_44",
+    "title": "Habiba",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Habiba(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_45",
+    "title": "Hali Dubu",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Hali_dubu(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_46",
+    "title": "Hanta Da Jini",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Hanta_da_jini_official_music_video(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_47",
+    "title": "Jaruma Mairo",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Jaruma_Mairo(256k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_48",
+    "title": "Labari",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Labari_Official_Audio(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_49",
+    "title": "Mai Jita Remix",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Mai_jita_remix(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_50",
+    "title": "Mai Waka",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Mai_waka__official_Video_(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_51",
+    "title": "Maimuna",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Maimuna_official_Audio(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_52",
+    "title": "Manyan Mata",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Manyan_mata(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_53",
+    "title": "Maryam Hannamy Amarya",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Maryam_hannamy_Amarya(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_54",
+    "title": "Masoyiya",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Masoyiya(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_55",
+    "title": "Matan Arewa (feat. Nazifi Asnanic)",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Matan_arewa_feat_Nazifi_Asnanic(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_56",
+    "title": "Na Samu Mata",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Na_samu_mata__official_Audio__(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_57",
+    "title": "Nafisa Yar Gata",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Nafisa_Yar_gata(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_58",
+    "title": "Nijar Nigeria Uwa Daya Uba Daya",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Nijar_Nigeria_uwa_daya_uba_daya(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_59",
+    "title": "Oga",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_OGA(256k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_60",
+    "title": "Rayuwa",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Rayuwa(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_61",
+    "title": "Rukayya",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Rukayya_official_Music_Video(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_62",
+    "title": "Sako",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Sako(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_63",
+    "title": "Salma",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Salma(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_64",
+    "title": "Sardaunan Dutse (Nasir Haladu Dano)",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Sardaunan_Dutse___Nasir_Haladu_Dano__(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_65",
+    "title": "Sulaiman Da Aisha",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Sulaiman_Da_Aisha(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_66",
+    "title": "Tambura",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Tambura_official_video(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_67",
+    "title": "Tauraruwa",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Tauraruwa_video(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_68",
+    "title": "Wai Yaushe Ne",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Wai_yaushe_ne(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_69",
+    "title": "Waka",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Waka(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_70",
+    "title": "Wasika",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Wasika(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_71",
+    "title": "Zaki",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Zaki_official_Audio_2022(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_72",
+    "title": "Zinariyar Turakin Fika (Habiba)",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Zinariyar_turakin_fika___Habiba__(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_73",
+    "title": "Zo Kiji",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-_Zo_kiji(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_74",
+    "title": "Sa'adatu",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita_-__Sa_adatu___official_Audio(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_75",
     "title": "Aure Yana Da Dadi",
     "artist": "Ali Jita",
     "durationMs": 192000,
@@ -64,7 +600,7 @@
     "coverUrl": null
   },
   {
-    "id": "song_09",
+    "id": "song_76",
     "title": "Love",
     "artist": "Ali Jita",
     "durationMs": 218000,
@@ -72,7 +608,7 @@
     "coverUrl": null
   },
   {
-    "id": "song_10",
+    "id": "song_77",
     "title": "Mai Waka",
     "artist": "Ali Jita",
     "durationMs": 202000,
@@ -80,7 +616,7 @@
     "coverUrl": null
   },
   {
-    "id": "song_11",
+    "id": "song_78",
     "title": "Shalelen Miji Amarya",
     "artist": "Ali Jita",
     "durationMs": 230000,
@@ -88,7 +624,7 @@
     "coverUrl": null
   },
   {
-    "id": "song_12",
+    "id": "song_79",
     "title": "Uwar Gida",
     "artist": "Ali Jita",
     "durationMs": 188000,
@@ -96,7 +632,15 @@
     "coverUrl": null
   },
   {
-    "id": "song_13",
+    "id": "song_80",
+    "title": "Bansan Bakincika Ba",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Ali_jita__-_Bansan_bakincika_ba_official_Video(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_81",
     "title": "Asha Ruwa",
     "artist": "Ali Jita",
     "durationMs": 210000,
@@ -104,11 +648,43 @@
     "coverUrl": null
   },
   {
-    "id": "song_14",
+    "id": "song_82",
     "title": "Bayanin Jita",
     "artist": "Ali Jita",
     "durationMs": 210000,
     "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/BAYANIN_JITA.mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_83",
+    "title": "Hubbi Aisha (feat. Sarkin Waka)",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/HUBBI_Aisha_-_Ali_Jita_x_Sarkin_Waka_Latest(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_84",
+    "title": "Kasata - Murya Daya",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Kasata_-_Murya_daya(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_85",
+    "title": "Nana Fatima",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/NANA_FATIMA_VIDEO_BY_ALI_JITA(128k).mp3",
+    "coverUrl": null
+  },
+  {
+    "id": "song_86",
+    "title": "Nasamu Mata (feat. Rahama Sadau)",
+    "artist": "Ali Jita",
+    "durationMs": 210000,
+    "remoteUrl": "https://pub-88a630e0cfef48af900d2b050908e550.r2.dev/Nasamu_Mata_-_Alijita_x_Rahama_Sadau__Official_Video_(256k).mp3",
     "coverUrl": null
   }
 ]
