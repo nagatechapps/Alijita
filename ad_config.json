@@ -1,1 +1,11 @@
-
+{
+  "ad_enabled": true,
+  "app_id": "ca-app-pub-3711830704270404~2211589071",
+  "banner_ad_unit_id": "ca-app-pub-3711830704270404/2608146060",
+  "interstitial_ad_unit_id": "ca-app-pub-3711830704270404/8571432539",
+  "app_open_ad_unit_id": "ca-app-pub-3711830704270404/9834189532",
+  "song_play_threshold": 4,
+  "navigation_change_threshold": 5,
+  "min_time_between_interstitials_sec": 180,
+  "min_time_between_app_open_sec": 240
+}
